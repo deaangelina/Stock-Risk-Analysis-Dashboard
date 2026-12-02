@@ -87,7 +87,3 @@ stock-risk-analysis-dashboard/
 
 - Users upload their own CSV data.
 - VaR is a statistical risk estimate based on the selected historical return series and method; it is not a guarantee of maximum possible loss.
-
-## Author
-
-**Dea Angelina Syafitri**
